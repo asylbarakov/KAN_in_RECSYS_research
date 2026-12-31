@@ -1,0 +1,735 @@
+[
+  {
+    "model": "Control-SASRec-CE (train+val)",
+    "seed": 0,
+    "cfg": {
+      "hidden_units": 128,
+      "num_blocks": 2,
+      "num_heads": 1,
+      "dropout_rate": 0.3,
+      "maxlen": 50
+    },
+    "best_epoch": 55,
+    "n_params": 7766656,
+    "sec_per_epoch": 0,
+    "val": {},
+    "test": {
+      "Recall@10": 0.17769276128363065,
+      "NDCG@10": 0.13567904384992585,
+      "Recall@20": 0.21470690622846467,
+      "NDCG@20": 0.14500580432258212
+    }
+  },
+  {
+    "model": "Rerank-KAN (SASRec-CE backbone)",
+    "seed": 0,
+    "cfg": {
+      "lr": 0.003,
+      "features": 9
+    },
+    "best_epoch": 17,
+    "n_params": 1120,
+    "sec_per_epoch": 3.961779719307309,
+    "val": {
+      "Recall@10": 0.19837549328804016,
+      "NDCG@10": 0.15204274654388428,
+      "Recall@20": 0.2377806156873703,
+      "NDCG@20": 0.16194003820419312
+    },
+    "test": {
+      "Recall@10": 0.18080805242061615,
+      "NDCG@10": 0.14003126323223114,
+      "Recall@20": 0.21525394916534424,
+      "NDCG@20": 0.1487085372209549
+    }
+  },
+  {
+    "model": "Rerank-KAN (SASRec-CE backbone)",
+    "seed": 1,
+    "cfg": {
+      "lr": 0.003,
+      "features": 9
+    },
+    "best_epoch": 15,
+    "n_params": 1120,
+    "sec_per_epoch": 3.69308560772946,
+    "val": {
+      "Recall@10": 0.19837549328804016,
+      "NDCG@10": 0.15183867514133453,
+      "Recall@20": 0.23647816479206085,
+      "NDCG@20": 0.16143077611923218
+    },
+    "test": {
+      "Recall@10": 0.18078674376010895,
+      "NDCG@10": 0.1402750164270401,
+      "Recall@20": 0.21539248526096344,
+      "NDCG@20": 0.14898201823234558
+    }
+  },
+  {
+    "model": "Rerank-KAN (SASRec-CE backbone)",
+    "seed": 2,
+    "cfg": {
+      "lr": 0.003,
+      "features": 9
+    },
+    "best_epoch": 5,
+    "n_params": 1120,
+    "sec_per_epoch": 3.7008065117730036,
+    "val": {
+      "Recall@10": 0.19849389791488647,
+      "NDCG@10": 0.15162557363510132,
+      "Recall@20": 0.23598086833953857,
+      "NDCG@20": 0.16106222569942474
+    },
+    "test": {
+      "Recall@10": 0.18098567426204681,
+      "NDCG@10": 0.14005155861377716,
+      "Recall@20": 0.21506567299365997,
+      "NDCG@20": 0.14862188696861267
+    }
+  },
+  {
+    "model": "Rerank-LINEAR (SASRec-CE backbone)",
+    "seed": 0,
+    "cfg": {
+      "lr": 0.003,
+      "features": 9
+    },
+    "best_epoch": 7,
+    "n_params": 10,
+    "sec_per_epoch": 0.47554839741099963,
+    "val": {
+      "Recall@10": 0.19562849402427673,
+      "NDCG@10": 0.14940136671066284,
+      "Recall@20": 0.23441793024539948,
+      "NDCG@20": 0.1591707170009613
+    },
+    "test": {
+      "Recall@10": 0.17899997532367706,
+      "NDCG@10": 0.13825371861457825,
+      "Recall@20": 0.2137371450662613,
+      "NDCG@20": 0.14699886739253998
+    }
+  },
+  {
+    "model": "Rerank-LINEAR (SASRec-CE backbone)",
+    "seed": 1,
+    "cfg": {
+      "lr": 0.003,
+      "features": 9
+    },
+    "best_epoch": 14,
+    "n_params": 10,
+    "sec_per_epoch": 0.4079463879267375,
+    "val": {
+      "Recall@10": 0.19598370790481567,
+      "NDCG@10": 0.14952945709228516,
+      "Recall@20": 0.23477314412593842,
+      "NDCG@20": 0.1592796891927719
+    },
+    "test": {
+      "Recall@10": 0.17920245230197906,
+      "NDCG@10": 0.13834892213344574,
+      "Recall@20": 0.2140248715877533,
+      "NDCG@20": 0.14711259305477142
+    }
+  },
+  {
+    "model": "Rerank-LINEAR (SASRec-CE backbone)",
+    "seed": 2,
+    "cfg": {
+      "lr": 0.003,
+      "features": 9
+    },
+    "best_epoch": 15,
+    "n_params": 10,
+    "sec_per_epoch": 0.4181217394377056,
+    "val": {
+      "Recall@10": 0.196102112531662,
+      "NDCG@10": 0.14952273666858673,
+      "Recall@20": 0.23467841744422913,
+      "NDCG@20": 0.15922044217586517
+    },
+    "test": {
+      "Recall@10": 0.17922376096248627,
+      "NDCG@10": 0.13831830024719238,
+      "Recall@20": 0.2139076590538025,
+      "NDCG@20": 0.14704786241054535
+    }
+  },
+  {
+    "model": "Rerank-MLP (SASRec-CE backbone)",
+    "seed": 0,
+    "cfg": {
+      "lr": 0.001,
+      "features": 9
+    },
+    "best_epoch": 11,
+    "n_params": 1409,
+    "sec_per_epoch": 0.5807175159454345,
+    "val": {
+      "Recall@10": 0.19780714809894562,
+      "NDCG@10": 0.151560977101326,
+      "Recall@20": 0.23671497404575348,
+      "NDCG@20": 0.16135437786579132
+    },
+    "test": {
+      "Recall@10": 0.1805274337530136,
+      "NDCG@10": 0.14011406898498535,
+      "Recall@20": 0.21476729214191437,
+      "NDCG@20": 0.14874012768268585
+    }
+  },
+  {
+    "model": "Rerank-MLP (SASRec-CE backbone)",
+    "seed": 1,
+    "cfg": {
+      "lr": 0.001,
+      "features": 9
+    },
+    "best_epoch": 9,
+    "n_params": 1409,
+    "sec_per_epoch": 0.5932097434997559,
+    "val": {
+      "Recall@10": 0.197570338845253,
+      "NDCG@10": 0.15134528279304504,
+      "Recall@20": 0.23650184273719788,
+      "NDCG@20": 0.16116055846214294
+    },
+    "test": {
+      "Recall@10": 0.180634006857872,
+      "NDCG@10": 0.14014603197574615,
+      "Recall@20": 0.2148561030626297,
+      "NDCG@20": 0.1487635225057602
+    }
+  },
+  {
+    "model": "Rerank-MLP (SASRec-CE backbone)",
+    "seed": 2,
+    "cfg": {
+      "lr": 0.001,
+      "features": 9
+    },
+    "best_epoch": 7,
+    "n_params": 1409,
+    "sec_per_epoch": 0.6130780523473566,
+    "val": {
+      "Recall@10": 0.19775977730751038,
+      "NDCG@10": 0.15141406655311584,
+      "Recall@20": 0.23624135553836823,
+      "NDCG@20": 0.16109909117221832
+    },
+    "test": {
+      "Recall@10": 0.18039244413375854,
+      "NDCG@10": 0.14003044366836548,
+      "Recall@20": 0.21465006470680237,
+      "NDCG@20": 0.14865513145923615
+    }
+  },
+  {
+    "model": "Rerank-NONE (SASRec-CE backbone)",
+    "seed": 0,
+    "best_epoch": 0,
+    "n_params": 0,
+    "sec_per_epoch": 0,
+    "val": {
+      "Recall@10": 0.18793217837810516,
+      "NDCG@10": 0.14241430163383484,
+      "Recall@20": 0.22769252955913544,
+      "NDCG@20": 0.15244446694850922
+    },
+    "test": {
+      "Recall@10": 0.17080144584178925,
+      "NDCG@10": 0.13063088059425354,
+      "Recall@20": 0.20622774958610535,
+      "NDCG@20": 0.13954679667949677
+    }
+  },
+  {
+    "model": "SASRec-KAN [base]",
+    "variant": "base",
+    "seed": 0,
+    "cfg": {
+      "hidden_units": 128,
+      "num_blocks": 2,
+      "num_heads": 1,
+      "dropout_rate": 0.3,
+      "maxlen": 50
+    },
+    "best_epoch": 15,
+    "n_params": 7766656,
+    "sec_per_epoch": 64.28536408288139,
+    "val": {
+      "Recall@10": 0.18872240812179855,
+      "NDCG@10": 0.14109204033744213,
+      "Recall@20": 0.22894065659256732,
+      "NDCG@20": 0.15122287289007166
+    },
+    "test": {
+      "Recall@10": 0.1708121088116399,
+      "NDCG@10": 0.1298822737533164,
+      "Recall@20": 0.20659008077751018,
+      "NDCG@20": 0.13889086371071754
+    }
+  },
+  {
+    "model": "SASRec-KAN [base]",
+    "variant": "base",
+    "seed": 1,
+    "cfg": {
+      "hidden_units": 128,
+      "num_blocks": 2,
+      "num_heads": 1,
+      "dropout_rate": 0.3,
+      "maxlen": 50
+    },
+    "best_epoch": 20,
+    "n_params": 7766656,
+    "sec_per_epoch": 66.36181228160858,
+    "val": {
+      "Recall@10": 0.1882748282501048,
+      "NDCG@10": 0.141400974905982,
+      "Recall@20": 0.22848597227846573,
+      "NDCG@20": 0.15153927971982262
+    },
+    "test": {
+      "Recall@10": 0.17043912558522845,
+      "NDCG@10": 0.13027354504336686,
+      "Recall@20": 0.20615315756942817,
+      "NDCG@20": 0.13925539191513447
+    }
+  },
+  {
+    "model": "SASRec-KAN [base]",
+    "variant": "base",
+    "seed": 2,
+    "cfg": {
+      "hidden_units": 128,
+      "num_blocks": 2,
+      "num_heads": 1,
+      "dropout_rate": 0.3,
+      "maxlen": 50
+    },
+    "best_epoch": 20,
+    "n_params": 7766656,
+    "sec_per_epoch": 66.38495016694068,
+    "val": {
+      "Recall@10": 0.18866202036133195,
+      "NDCG@10": 0.14148063843685776,
+      "Recall@20": 0.22892644770775167,
+      "NDCG@20": 0.1516204838645798
+    },
+    "test": {
+      "Recall@10": 0.16906086375810794,
+      "NDCG@10": 0.12922666527418902,
+      "Recall@20": 0.20501999900537807,
+      "NDCG@20": 0.1382960149167065
+    }
+  },
+  {
+    "model": "SASRec-KAN [kan_all]",
+    "variant": "kan_all",
+    "seed": 0,
+    "cfg": {
+      "hidden_units": 128,
+      "num_blocks": 2,
+      "num_heads": 1,
+      "dropout_rate": 0.3,
+      "maxlen": 50
+    },
+    "best_epoch": 25,
+    "n_params": 9342688,
+    "sec_per_epoch": 193.28668735292223,
+    "val": {
+      "Recall@10": 0.17678339265542745,
+      "NDCG@10": 0.13349080992123397,
+      "Recall@20": 0.21455416071669614,
+      "NDCG@20": 0.14299675120101502
+    },
+    "test": {
+      "Recall@10": 0.15939882208344877,
+      "NDCG@10": 0.12194735462002236,
+      "Recall@20": 0.1926760303217602,
+      "NDCG@20": 0.13031645993365842
+    }
+  },
+  {
+    "model": "SASRec-KAN [kan_all]",
+    "variant": "kan_all",
+    "seed": 1,
+    "cfg": {
+      "hidden_units": 128,
+      "num_blocks": 2,
+      "num_heads": 1,
+      "dropout_rate": 0.3,
+      "maxlen": 50
+    },
+    "best_epoch": 25,
+    "n_params": 9342688,
+    "sec_per_epoch": 184.43231428464253,
+    "val": {
+      "Recall@10": 0.1783072955519086,
+      "NDCG@10": 0.13469880860861885,
+      "Recall@20": 0.21581519924408732,
+      "NDCG@20": 0.14414398611098767
+    },
+    "test": {
+      "Recall@10": 0.1591750321476019,
+      "NDCG@10": 0.12206264126106614,
+      "Recall@20": 0.19304901354817167,
+      "NDCG@20": 0.13058408350731673
+    }
+  },
+  {
+    "model": "SASRec-KAN [kan_all]",
+    "variant": "kan_all",
+    "seed": 2,
+    "cfg": {
+      "hidden_units": 128,
+      "num_blocks": 2,
+      "num_heads": 1,
+      "dropout_rate": 0.3,
+      "maxlen": 50
+    },
+    "best_epoch": 20,
+    "n_params": 9342688,
+    "sec_per_epoch": 181.44909764528273,
+    "val": {
+      "Recall@10": 0.17606939619343975,
+      "NDCG@10": 0.13270672123923896,
+      "Recall@20": 0.21356664322200672,
+      "NDCG@20": 0.1421424691976241
+    },
+    "test": {
+      "Recall@10": 0.15861378119738273,
+      "NDCG@10": 0.12116844983347072,
+      "Recall@20": 0.1919194072053255,
+      "NDCG@20": 0.1295523906952136
+    }
+  },
+  {
+    "model": "SASRec-KAN [kan_attn]",
+    "variant": "kan_attn",
+    "seed": 0,
+    "cfg": {
+      "hidden_units": 128,
+      "num_blocks": 2,
+      "num_heads": 1,
+      "dropout_rate": 0.3,
+      "maxlen": 50
+    },
+    "best_epoch": 20,
+    "n_params": 8817344,
+    "sec_per_epoch": 142.2273300051689,
+    "val": {
+      "Recall@10": 0.17818296780977144,
+      "NDCG@10": 0.13350736294628665,
+      "Recall@20": 0.2166783889966396,
+      "NDCG@20": 0.14319793335683784
+    },
+    "test": {
+      "Recall@10": 0.1597966708582877,
+      "NDCG@10": 0.12175006235401377,
+      "Recall@20": 0.19474342306244094,
+      "NDCG@20": 0.13054908275133362
+    }
+  },
+  {
+    "model": "SASRec-KAN [kan_attn]",
+    "variant": "kan_attn",
+    "seed": 1,
+    "cfg": {
+      "hidden_units": 128,
+      "num_blocks": 2,
+      "num_heads": 1,
+      "dropout_rate": 0.3,
+      "maxlen": 50
+    },
+    "best_epoch": 20,
+    "n_params": 8817344,
+    "sec_per_epoch": 157.63009924292564,
+    "val": {
+      "Recall@10": 0.1783996533032105,
+      "NDCG@10": 0.1339044974935437,
+      "Recall@20": 0.2176445931641055,
+      "NDCG@20": 0.14379402624943952
+    },
+    "test": {
+      "Recall@10": 0.16066341283204388,
+      "NDCG@10": 0.12214066078661229,
+      "Recall@20": 0.19589789495371457,
+      "NDCG@20": 0.1310045865951067
+    }
+  },
+  {
+    "model": "SASRec-KAN [kan_attn]",
+    "variant": "kan_attn",
+    "seed": 2,
+    "cfg": {
+      "hidden_units": 128,
+      "num_blocks": 2,
+      "num_heads": 1,
+      "dropout_rate": 0.3,
+      "maxlen": 50
+    },
+    "best_epoch": 15,
+    "n_params": 8817344,
+    "sec_per_epoch": 147.6277952534812,
+    "val": {
+      "Recall@10": 0.17901063535028452,
+      "NDCG@10": 0.13451178845236786,
+      "Recall@20": 0.21718990885000392,
+      "NDCG@20": 0.14411981893588333
+    },
+    "test": {
+      "Recall@10": 0.16287999886328922,
+      "NDCG@10": 0.1242814294895053,
+      "Recall@20": 0.1971340679326783,
+      "NDCG@20": 0.1329028171455916
+    }
+  },
+  {
+    "model": "SASRec-KAN [kan_ffn]",
+    "variant": "kan_ffn",
+    "seed": 0,
+    "cfg": {
+      "hidden_units": 128,
+      "num_blocks": 2,
+      "num_heads": 1,
+      "dropout_rate": 0.3,
+      "maxlen": 50
+    },
+    "best_epoch": 30,
+    "n_params": 8292000,
+    "sec_per_epoch": 99.59244485855102,
+    "val": {
+      "Recall@10": 0.18691077530779998,
+      "NDCG@10": 0.1405100500112679,
+      "Recall@20": 0.22675604055215726,
+      "NDCG@20": 0.15053530887865096
+    },
+    "test": {
+      "Recall@10": 0.16850316502909268,
+      "NDCG@10": 0.12872300796781427,
+      "Recall@20": 0.20385131822928879,
+      "NDCG@20": 0.13763270156593566
+    }
+  },
+  {
+    "model": "SASRec-KAN [kan_ffn]",
+    "variant": "kan_ffn",
+    "seed": 1,
+    "cfg": {
+      "hidden_units": 128,
+      "num_blocks": 2,
+      "num_heads": 1,
+      "dropout_rate": 0.3,
+      "maxlen": 50
+    },
+    "best_epoch": 25,
+    "n_params": 8292000,
+    "sec_per_epoch": 101.64983690579733,
+    "val": {
+      "Recall@10": 0.18878279588226518,
+      "NDCG@10": 0.14197453533306406,
+      "Recall@20": 0.2282373167941914,
+      "NDCG@20": 0.15190011141573026
+    },
+    "test": {
+      "Recall@10": 0.16912125151857457,
+      "NDCG@10": 0.12920619680279902,
+      "Recall@20": 0.20435573364024526,
+      "NDCG@20": 0.13808333568605113
+    }
+  },
+  {
+    "model": "SASRec-KAN [kan_ffn]",
+    "variant": "kan_ffn",
+    "seed": 2,
+    "cfg": {
+      "hidden_units": 128,
+      "num_blocks": 2,
+      "num_heads": 1,
+      "dropout_rate": 0.3,
+      "maxlen": 50
+    },
+    "best_epoch": 10,
+    "n_params": 8292000,
+    "sec_per_epoch": 101.732315214475,
+    "val": {
+      "Recall@10": 0.1866159409478747,
+      "NDCG@10": 0.14046075792832358,
+      "Recall@20": 0.22582891081793446,
+      "NDCG@20": 0.15034366403511945
+    },
+    "test": {
+      "Recall@10": 0.1681479429087008,
+      "NDCG@10": 0.12857864568670446,
+      "Recall@20": 0.2032900672790696,
+      "NDCG@20": 0.13742146233559652
+    }
+  },
+  {
+    "model": "SASRec-KAN [kan_out]",
+    "variant": "kan_out",
+    "seed": 0,
+    "cfg": {
+      "hidden_units": 128,
+      "num_blocks": 2,
+      "num_heads": 1,
+      "dropout_rate": 0.3,
+      "maxlen": 50
+    },
+    "best_epoch": 15,
+    "n_params": 8029328,
+    "sec_per_epoch": 83.29686381476266,
+    "val": {
+      "Recall@10": 0.18493218809721718,
+      "NDCG@10": 0.13827946022492407,
+      "Recall@20": 0.2251788543376173,
+      "NDCG@20": 0.14841215376941785
+    },
+    "test": {
+      "Recall@10": 0.1677714074610854,
+      "NDCG@10": 0.12704174685105737,
+      "Recall@20": 0.203840661565677,
+      "NDCG@20": 0.13611685497716716
+    }
+  },
+  {
+    "model": "SASRec-KAN [kan_out]",
+    "variant": "kan_out",
+    "seed": 1,
+    "cfg": {
+      "hidden_units": 128,
+      "num_blocks": 2,
+      "num_heads": 1,
+      "dropout_rate": 0.3,
+      "maxlen": 50
+    },
+    "best_epoch": 25,
+    "n_params": 8029328,
+    "sec_per_epoch": 87.72883762253656,
+    "val": {
+      "Recall@10": 0.18581669117699298,
+      "NDCG@10": 0.13908390748254965,
+      "Recall@20": 0.22571523973940905,
+      "NDCG@20": 0.14913156595134366
+    },
+    "test": {
+      "Recall@10": 0.16586741689578494,
+      "NDCG@10": 0.12608542099795259,
+      "Recall@20": 0.20170932884332574,
+      "NDCG@20": 0.13510924744004876
+    }
+  },
+  {
+    "model": "SASRec-KAN [kan_out]",
+    "variant": "kan_out",
+    "seed": 2,
+    "cfg": {
+      "hidden_units": 128,
+      "num_blocks": 2,
+      "num_heads": 1,
+      "dropout_rate": 0.3,
+      "maxlen": 50
+    },
+    "best_epoch": 10,
+    "n_params": 8029328,
+    "sec_per_epoch": 94.0410965681076,
+    "val": {
+      "Recall@10": 0.18430699716532747,
+      "NDCG@10": 0.1379991710769106,
+      "Recall@20": 0.2240847702068103,
+      "NDCG@20": 0.14800673888157626
+    },
+    "test": {
+      "Recall@10": 0.16511079377935023,
+      "NDCG@10": 0.12556384083146696,
+      "Recall@20": 0.20084969131197739,
+      "NDCG@20": 0.1345606296103816
+    }
+  },
+  {
+    "model": "SASRec-KAN [kan_qkv]",
+    "variant": "kan_qkv",
+    "seed": 0,
+    "cfg": {
+      "hidden_units": 128,
+      "num_blocks": 2,
+      "num_heads": 1,
+      "dropout_rate": 0.3,
+      "maxlen": 50
+    },
+    "best_epoch": 30,
+    "n_params": 8554672,
+    "sec_per_epoch": 123.64580018043517,
+    "val": {
+      "Recall@10": 0.17931967859502546,
+      "NDCG@10": 0.13528100022967676,
+      "Recall@20": 0.21827688853840307,
+      "NDCG@20": 0.14509661616021688
+    },
+    "test": {
+      "Recall@10": 0.16216600240130152,
+      "NDCG@10": 0.12398624653914703,
+      "Recall@20": 0.1964520414615259,
+      "NDCG@20": 0.13261089803153558
+    }
+  },
+  {
+    "model": "SASRec-KAN [kan_qkv]",
+    "variant": "kan_qkv",
+    "seed": 1,
+    "cfg": {
+      "hidden_units": 128,
+      "num_blocks": 2,
+      "num_heads": 1,
+      "dropout_rate": 0.3,
+      "maxlen": 50
+    },
+    "best_epoch": 20,
+    "n_params": 8554672,
+    "sec_per_epoch": 127.97094054222107,
+    "val": {
+      "Recall@10": 0.18195897894953714,
+      "NDCG@10": 0.13712123881500418,
+      "Recall@20": 0.2201204913432369,
+      "NDCG@20": 0.14673467734879075
+    },
+    "test": {
+      "Recall@10": 0.1638390985883473,
+      "NDCG@10": 0.1257582294374108,
+      "Recall@20": 0.19856561307785758,
+      "NDCG@20": 0.13449957762422612
+    }
+  },
+  {
+    "model": "SASRec-KAN [kan_qkv]",
+    "variant": "kan_qkv",
+    "seed": 2,
+    "cfg": {
+      "hidden_units": 128,
+      "num_blocks": 2,
+      "num_heads": 1,
+      "dropout_rate": 0.3,
+      "maxlen": 50
+    },
+    "best_epoch": 45,
+    "n_params": 8554672,
+    "sec_per_epoch": 132.75584297180177,
+    "val": {
+      "Recall@10": 0.181745845677302,
+      "NDCG@10": 0.13674580750133097,
+      "Recall@20": 0.2201915357673153,
+      "NDCG@20": 0.14642584152382662
+    },
+    "test": {
+      "Recall@10": 0.16303274437505771,
+      "NDCG@10": 0.1247699795301692,
+      "Recall@20": 0.19830985315117544,
+      "NDCG@20": 0.13365733964049373
+    }
+  }
+]
